@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>Respect RP - قوانين السيرفر</title>
+
+<style>
+    body {
+        margin: 0;
+        background: #000;
+        font-family: "Tajawal", sans-serif;
+        color: #fff;
+        text-align: center;
+    }
+
+    /* هيدر */
+    .header {
+        background: linear-gradient(180deg, #000, #1a1a1a);
+        padding: 50px 0;
+        box-shadow: 0 0 25px #ffd700;
+    }
+
+    .logo {
+        width: 180px;
+        margin-bottom: 15px;
+        filter: drop-shadow(0 0 12px #ffd700);
+    }
+
+    .title {
+        font-size: 55px;
+        color: #ffd700;
+        font-weight: 900;
+        letter-spacing: 2px;
+        text-shadow: 0 0 22px #ffd700;
+    }
+
+    h2 {
+        color: #ffd700;
+        font-size: 27px;
+        text-shadow: 0 0 12px #ffd700;
+        margin: 15px 0;
+    }
+
+    /* القوائم */
+    .container {
+        width: 90%;
+        max-width: 820px;
+        margin: 30px auto;
+    }
+
+    .menu {
+        background: rgba(255, 215, 0, 0.12);
+        border: 1px solid #ffd700;
+        padding: 18px;
+        border-radius: 12px;
+        font-size: 22px;
+        font-weight: 700;
+        cursor: pointer;
+        transition: 0.3s;
+        margin-bottom: 10px;
+        text-align: right;
+    }
+
+    .menu:hover {
+        background: rgba(255, 215, 0, 0.22);
+        box-shadow: 0 0 12px #ffd700;
+    }
+
+    .content {
+        display: none;
+        background: rgba(255, 215, 0, 0.08);
+        padding: 16px 22px;
+        border-radius: 10px;
+        border: 1px solid #ffd700;
+        margin-top: 8px;
+        margin-bottom: 18px;
+        text-align: right;
+        line-height: 1.9;
+        font-size: 18px;
+    }
+
+    /* الفوتر */
+    footer {
+        margin-top: 50px;
+        padding: 25px;
+        font-size: 18px;
+        background: rgba(255, 215, 0, 0.10);
+        border-top: 2px solid #ffd700;
+        color: #ffd700;
+        line-height: 2;
+        box-shadow: 0 0 15px #ffd700;
+    }
+
+    a {
+        color: #ffd700;
+        font-weight: bold;
+        text-decoration: none;
+    }
+</style>
+
+<script>
+function toggleContent(id) {
+    let box = document.getElementById(id);
+    box.style.display = box.style.display === "block" ? "none" : "block";
+}
+</script>
+
+</head>
+<body>
+
+<!-- هيدر -->
+<div class="header">
+    <img class="logo" src="YOUR_LOGO_URL" alt="Respect RP Logo">
+    <div class="title">Respect RP ⚡</div>
+</div>
+
+<!-- القوانين -->
+<div class="container">
+
+    <!-- قوانين عامة -->
+    <div class="menu" onclick="toggleContent('general')">📌 القوانين العامة</div>
+    <div class="content" id="general">
+        • احترام اللاعبين والإدارة واجب أساسي داخل السيرفر.<br>
+        • أي إساءة عنصرية – سب – تحقير → باند مباشر.<br>
+        • يمنع التخريب – السبام – الإزعاج الصوتي.<br>
+        • يمنع استغلال الأخطاء، التبليغ عنها ضروري.<br>
+        • يمنع القفز بين السيرفرات بقصد التخريب.<br>
+        • يمنع بيع الحسابات أو الشخصيات داخل RP.
+    </div>
+
+    <!-- قوانين السيرفر -->
+    <div class="menu" onclick="toggleContent('server')">🚦 قوانين السيرفر</div>
+    <div class="content" id="server">
+        • يمنع قتل اللاعبين بدون سبب منطقي واضح.<br>
+        • يمنع الدهس العشوائي بالسيارات (VDM).<br>
+        • يمنع استخدام المعلومات خارج اللعبة IC / OOC.<br>
+        • أي سيناريو لازم يكون واقعي ومفهوم.<br>
+        • يمنع التخريب داخل السيناريوهات الجارية.<br>
+        • لا يسمح بالهرب بعد الموت أو عدم الاستجابة.
+    </div>
+
+    <!-- قوانين الرول بلاي -->
+    <div class="menu" onclick="toggleContent('rp')">🎭 قوانين الرول بلاي</div>
+    <div class="content" id="rp">
+        • لازم تتصرف تصرفات منطقية تمثل شخصيتك داخل RP.<br>
+        • يمنع الميتاغيمينغ: استعمال معلومات خارجية داخل اللعبة.<br>
+        • يمنع الباورغيمينغ: فرض شيء على لاعب بدون تفاعل.<br>
+        • بعد الموت: تنسى آخر 15 دقيقة من الأحداث.<br>
+        • يجب أن يكون السلاح ظاهر عند التهديد.<br>
+        • السيناريوهات الكبيرة لازم تتوثق بالفيديو.
+    </div>
+
+    <!-- قوانين الشرطة -->
+    <div class="menu" onclick="toggleContent('police')">👮‍♂️ قوانين الشرطة</div>
+    <div class="content" id="police">
+        • احترام الرتب العليا واجب.<br>
+        • استعمال السلاح فقط عندما يكون الوضع يستوجب.<br>
+        • إعطاء إنذار قبل إطلاق النار إن أمكن.<br>
+        • التفتيش فقط مع سبب قانوني أو اشتباه منطقي.<br>
+        • يمنع الاعتقال بلا دليل واضح.<br>
+        • كتابة تقرير بعد أي عملية مهمة.
+    </div>
+
+    <!-- قوانين العصابات -->
+    <div class="menu" onclick="toggleContent('gangs')">🔪 قوانين العصابات</div>
+    <div class="content" id="gangs">
+        • ممنوع الاستفزاز المقصود أو التخريب العشوائي.<br>
+        • الخطف يجب أن يكون له سبب قوي داخل RP.<br>
+        • ممنوع الإتاوات بدون سيناريو واضح.<br>
+        • الهجوم على الشرطة يحتاج تخطيط تام.<br>
+        • العصابة يجب أن يكون لها هوية وأسلوب واضح.
+    </div>
+
+    <!-- قوانين المداهمات -->
+    <div class="menu" onclick="toggleContent('raids')">🚨 قوانين المداهمة</div>
+    <div class="content" id="raids">
+        • المداهمة تتم فقط بوجود دليل أو سبب قوي.<br>
+        • يجب تحديد خطة كاملة قبل التنفيذ.<br>
+        • يمنع المداهمات العشوائية بدون توثيق.<br>
+        • يمنع قتل جميع الموجودين بدون سبب منطقي.<br>
+        • يجب إعطاء أوامر واضحة قبل الاشتباك.
+    </div>
+
+    <!-- قوانين السرقة -->
+    <div class="menu" onclick="toggleContent('robbery')">💰 قوانين السرقة</div>
+    <div class="content" id="robbery">
+        • عدد الشرطة يجب أن يكون مناسبًا للسرقة.<br>
+        • ممنوع قتل الرهائن إلا بوجود سبب قوي.<br>
+        • ممنوع طلب أشياء غير منطقية في المفاوضة.<br>
+        • يجب تحديد سيناريو الهروب قبل البدء.<br>
+        • يمنع فتح سرقة بدون استعداد.
+    </div>
+
+    <!-- قوانين الإعدامات -->
+    <div class="menu" onclick="toggleContent('execution')">⚔️ قوانين الإعدامات</div>
+    <div class="content" id="execution">
+        • الإعدام يتم فقط بعد جريمة كبيرة واضحة جدًا.<br>
+        • يجب وجود دليل أو اعتراف أو شهود.<br>
+        • يمنع الإعدام بدافع شخصي أو انتقام.<br>
+        • يجب إعطاء فرصة أخيرة للمعتقل قبل التنفيذ.<br>
+        • يُفضّل التصوير لحمايتك من البلاغات.
+    </div>
+
+    <!-- قوانين الخطف -->
+    <div class="menu" onclick="toggleContent('kidnap')">🔒 قوانين الخطف</div>
+    <div class="content" id="kidnap">
+        • يمنع خطف اللاعبين بدون سبب داخل RP.<br>
+        • يجب معاملة المخطوف معاملة واقعية.<br>
+        • يجب إعطاء خيارات للتفاوض.<br>
+        • ممنوع تعذيب غير مبرر أو قتل غير منطقي.<br>
+        • يجب أن تكون نية الخطف واضحة من البداية.
+    </div>
+
+    <!-- قوانين الماب -->
+    <div class="menu" onclick="toggleContent('map')">🗺️ قوانين الماب</div>
+    <div class="content" id="map">
+        • يمنع استغلال الأماكن غير المصممة للعب.<br>
+        • يمنع التخييم في أماكن Spawn اللاعبين.<br>
+        • يمنع تخريب الدكاكين والمناطق الآمنة.<br>
+        • المناطق المحظورة لا يتم دخولها إلا بسيناريو.
+    </div>
+
+</div>
+
+<!-- فوتر -->
+<footer>
+# خـادم ريـسبكت سيتي للحياة الواقعية ⚡<br>
+يعطيك افضل جودة من خلال اللعب 🔮<br>
+الرول قوي والادارة متفاعلة وكل هذه الأشياء على جوالك، اسم اللعبة Lac 🎮<br>
+<a href="https://discord.gg/6hFwWVUd9S">رابط دخول السيرفر</a>
+</footer>
+
+</body>
+</html>
